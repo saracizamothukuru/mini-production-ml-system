@@ -1,0 +1,55 @@
+{
+  "threshold_used": 0.5800000000000001,
+  "test_baseline_at_0_5": {
+    "pr_auc": 0.6235,
+    "f1_macro": 0.7139,
+    "precision_churn": 0.5084,
+    "recall_churn": 0.8102
+  },
+  "test_lgbm_at_0_5": {
+    "pr_auc": 0.5983,
+    "f1_macro": 0.7098,
+    "precision_churn": 0.5228,
+    "recall_churn": 0.7059
+  },
+  "test_lgbm_tuned": {
+    "pr_auc": 0.5983,
+    "f1_macro": 0.7118,
+    "precision_churn": 0.5501,
+    "recall_churn": 0.631
+  },
+  "slices_contract": {
+    "Month-to-month": {
+      "count": 786,
+      "churn_rate": 0.4122,
+      "f1_macro": 0.6528
+    },
+    "One year": {
+      "count": 284,
+      "churn_rate": 0.1268,
+      "f1_macro": 0.5052
+    },
+    "Two year": {
+      "count": 339,
+      "churn_rate": 0.0413,
+      "f1_macro": 0.4864
+    }
+  },
+  "slices_internet": {
+    "DSL": {
+      "count": 482,
+      "churn_rate": 0.1784,
+      "f1_macro": 0.7121
+    },
+    "Fiber optic": {
+      "count": 624,
+      "churn_rate": 0.4263,
+      "f1_macro": 0.6465
+    },
+    "No": {
+      "count": 303,
+      "churn_rate": 0.0726,
+      "f1_macro": 0.5985
+    }
+  }
+}
